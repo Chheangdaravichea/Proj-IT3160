@@ -415,15 +415,6 @@ Course: **IT3160 - Introduction to Artificial Intelligence**
 
 Project topic: **A* Pathfinding Application in Central Nagoya**
 
-Group members:
-
-| No. | Full Name | Student ID |
-|---|---|---|
-| 1 | Your Name | Your Student ID |
-| 2 | Member Name | Student ID |
-| 3 | Member Name | Student ID |
-
----
 
 ## 15. License
 
