@@ -381,20 +381,7 @@ This demonstrates how AI search can adapt to dynamic environmental conditions.
 
 ---
 
-## 12. Future Improvements
-
-- Add Google-Map-style place search using dataset node names.
-- Add real user/admin login with protected admin APIs.
-- Expand the dataset to include more Nagoya roads.
-- Support different transport modes such as walking, bicycle, and car.
-- Import real road data from OpenStreetMap.
-- Add database storage for scenarios.
-- Improve UI and mobile responsiveness.
-- Deploy backend and frontend online.
-
----
-
-## 13. Course Knowledge Applied
+## 12. Course Knowledge Applied
 
 This project applies important topics from Introduction to Artificial Intelligence:
 
@@ -409,13 +396,13 @@ This project applies important topics from Introduction to Artificial Intelligen
 
 ---
 
-## 14. Author / Group Information
+## 13. Author / Group Information
 
 Course: **IT3160 - Introduction to Artificial Intelligence**
 
 Project topic: **A* Pathfinding Application in Central Nagoya**
 
 
-## 15. License
+## 14. License
 
 This project is for educational purposes.
